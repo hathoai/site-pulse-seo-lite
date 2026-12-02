@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hathoai.github.io/site-pulse-seo-lite/sitemap.xml

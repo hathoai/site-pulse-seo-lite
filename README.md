@@ -1,33 +1,27 @@
-# SitePulse SEO Lite — Offline Technical SEO, Sitemap & Broken-Link CLI
+# SitePulse SEO Pro — Offline Technical SEO Crawler
 
-> **Zero external dependencies. 100% offline Python 3.9+. Runs on macOS, Windows, and Linux in 3 seconds.**
+![SitePulse SEO Pro — Offline Technical SEO Crawler Cover](docs/cover.png)
 
-Keywords: `technical seo cli, screaming frog alternative offline, broken link checker html, sitemap validator python, json-ld schema checker`
+> **Replace $199/mo SEO crawlers. Audit HTML builds & sitemaps locally for broken links, orphan pages & JSON-LD.**
+> 100% Offline Python 3.9+ &bull; Zero External Dependencies &bull; macOS / Windows / Linux
 
-## Quickstart (3-Second Local Demo)
+[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-10b981?style=for-the-badge)](https://hathoai.github.io/site-pulse-seo-lite/)
+[![Buy PRO on Gumroad](https://img.shields.io/badge/Buy_PRO-Gumroad_$29-38bdf8?style=for-the-badge)](https://haminthoai.gumroad.com?utm_source=github&utm_medium=badge&utm_campaign=site-pulse-seo-lite)
+
+## Try Interactive Demo & Download
+- **Permanent Live Demo & Web3 USDC Checkout (-10% OFF):** [https://hathoai.github.io/site-pulse-seo-lite/](https://hathoai.github.io/site-pulse-seo-lite/)
+- **Buy Full PRO Desktop Web Studio on Gumroad (`$29` Personal / `$59` Agency):** [https://haminthoai.gumroad.com](https://haminthoai.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=site-pulse-seo-lite)
+- **Direct USDC / USDT Treasury (Base / Arbitrum / Polygon / OP / ETH — 10% OFF):** `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`
+
+## 3-Second CLI Quickstart (Free MIT LITE Edition)
 ```bash
 git clone https://github.com/hathoai/site-pulse-seo-lite.git
 cd site-pulse-seo-lite
 python3 -m site_pulse_seo_pro.cli audit-dir sample_data/demo_site
 ```
 
-## Lite CLI vs. PRO Desktop Web Studio
-| Feature | Open-Source Lite CLI | PRO / Commercial Edition |
-| --- | :---: | :---: |
-| Core Offline Python Engine | Yes | Yes |
-| Zero Cloud Uploads / Privacy-First | Yes | Yes |
-| Drag-and-Drop Local Web Studio (Non-Technical UI) | — | **Included** |
-| Executive HTML5 / PDF / Excel Deliverables | — | **Included** |
-| Commercial / Agency Client License | — | **Included** |
+## Real Executive HTML5 Report Output (PRO Edition)
+![SitePulse SEO Pro — Offline Technical SEO Crawler Output Proof](docs/output_proof.png)
 
-### Upgrade to PRO ($29 Personal / $59 Agency (10% OFF via USDC))
-- Local Drag-and-Drop Web Studio for `.zip` static builds & live URL crawls
-- Client-Ready Dark-Mode HTML5/PDF Technical SEO Scorecards + Auto Clean `sitemap.xml` generator
-- Unlimited Agency client audit rights (replaces $99-$259/mo crawler subscriptions)
-
-- **Buy via Gumroad (Card / PayPal):** [https://fact-sends-jennifer-mask.trycloudflare.com/p/site-pulse-seo-pro?utm_source=github&utm_medium=readme&utm_campaign=site-pulse-seo-lite](https://fact-sends-jennifer-mask.trycloudflare.com/p/site-pulse-seo-pro?utm_source=github&utm_medium=readme&utm_campaign=site-pulse-seo-lite)
-- **Direct Web3 USDC / USDT Checkout (10% OFF — Instant On-Chain Unlock):**
-  - Public Receiving Address (Base / Arbitrum / Polygon / Optimism / Ethereum): `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`
-
-## Sponsor Open-Source Development
-If this CLI saved you hours of manual work, you can sponsor continued development via GitHub Sponsors or send a direct USDC tip on Base/Arbitrum/Polygon to `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`.
+## Support Open-Source Development
+Sponsor ongoing offline-first developer tools via GitHub Sponsors or direct USDC on Base/Arbitrum/Polygon to `0x24b41A1A536aA9969AEC93aDf2E2f4A9eC22c2Dc`.
